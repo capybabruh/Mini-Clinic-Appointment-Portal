@@ -1,3 +1,4 @@
+
 # Lab04 – Mini Clinic Appointment Portal
 
 **Bài toán:** Mini Clinic Appointment Portal – cổng đặt lịch khám/tư vấn phòng khám.
